@@ -118,3 +118,9 @@ Below is a summary of the data quality improvements achieved after executing the
 | **Gender Variants** | 8 | 2 (Male, Female) | Normalized |
 | **Payment Variants** | 17 | 5 standard categories | Normalized |
 | **Data Quality Score** | **83.3%** | **97.5%** | **+14.2%** |
+
+
+---
+
+## 💭 Course Reflection
+This tutorial series helped me understand the practical applications of AI workflows and data validation pipelines. It gave me hands-on practice with generative models and prompting frameworks, teaching me how to integrate AI tools to automate data preparation and quality checks efficiently.
